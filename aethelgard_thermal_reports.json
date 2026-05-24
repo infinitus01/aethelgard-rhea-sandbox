@@ -1,0 +1,162 @@
+[
+  {
+    "battery_id": "BAT-LUNAR-001",
+    "thermal_stability_score": 0.63,
+    "estimated_crystalline_drift": 0.2616,
+    "estimated_brittleness": 0.3757,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-001",
+    "thermal_stability_score": 0.62,
+    "estimated_crystalline_drift": 0.2662,
+    "estimated_brittleness": 0.3757,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-001",
+    "thermal_stability_score": 0.62,
+    "estimated_crystalline_drift": 0.2721,
+    "estimated_brittleness": 0.3757,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-001",
+    "thermal_stability_score": 0.62,
+    "estimated_crystalline_drift": 0.2701,
+    "estimated_brittleness": 0.3757,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-001",
+    "thermal_stability_score": 0.62,
+    "estimated_crystalline_drift": 0.2642,
+    "estimated_brittleness": 0.3757,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-002",
+    "thermal_stability_score": 0.54,
+    "estimated_crystalline_drift": 0.3249,
+    "estimated_brittleness": 0.4377,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-002",
+    "thermal_stability_score": 0.5,
+    "estimated_crystalline_drift": 0.3682,
+    "estimated_brittleness": 0.4377,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-002",
+    "thermal_stability_score": 0.46,
+    "estimated_crystalline_drift": 0.4063,
+    "estimated_brittleness": 0.4377,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-002",
+    "thermal_stability_score": 0.45,
+    "estimated_crystalline_drift": 0.4217,
+    "estimated_brittleness": 0.4377,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-002",
+    "thermal_stability_score": 0.48,
+    "estimated_crystalline_drift": 0.3916,
+    "estimated_brittleness": 0.4377,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-003",
+    "thermal_stability_score": 0.37,
+    "estimated_crystalline_drift": 0.4785,
+    "estimated_brittleness": 0.5016,
+    "status": "FIELD_RISK",
+    "recommended_action": "restrict_charge_and_cool"
+  },
+  {
+    "battery_id": "BAT-LUNAR-003",
+    "thermal_stability_score": 0.0,
+    "estimated_crystalline_drift": 0.5732,
+    "estimated_brittleness": 0.5016,
+    "status": "FIELD_RECALL",
+    "recommended_action": "isolate_and_recall"
+  },
+  {
+    "battery_id": "BAT-LUNAR-003",
+    "thermal_stability_score": 0.0,
+    "estimated_crystalline_drift": 0.6131,
+    "estimated_brittleness": 0.5016,
+    "status": "FIELD_RECALL",
+    "recommended_action": "isolate_and_recall"
+  },
+  {
+    "battery_id": "BAT-LUNAR-003",
+    "thermal_stability_score": 0.0,
+    "estimated_crystalline_drift": 0.634,
+    "estimated_brittleness": 0.5018,
+    "status": "FIELD_RECALL",
+    "recommended_action": "isolate_and_recall"
+  },
+  {
+    "battery_id": "BAT-LUNAR-003",
+    "thermal_stability_score": 0.0,
+    "estimated_crystalline_drift": 0.6378,
+    "estimated_brittleness": 0.5018,
+    "status": "FIELD_RECALL",
+    "recommended_action": "isolate_and_recall"
+  },
+  {
+    "battery_id": "BAT-RHEA-004",
+    "thermal_stability_score": 0.53,
+    "estimated_crystalline_drift": 0.2693,
+    "estimated_brittleness": 0.6591,
+    "status": "FIELD_RISK",
+    "recommended_action": "apply_low_temp_preheat"
+  },
+  {
+    "battery_id": "BAT-RHEA-004",
+    "thermal_stability_score": 0.53,
+    "estimated_crystalline_drift": 0.2755,
+    "estimated_brittleness": 0.6591,
+    "status": "FIELD_RISK",
+    "recommended_action": "apply_low_temp_preheat"
+  },
+  {
+    "battery_id": "BAT-RHEA-004",
+    "thermal_stability_score": 0.52,
+    "estimated_crystalline_drift": 0.2835,
+    "estimated_brittleness": 0.6591,
+    "status": "FIELD_RISK",
+    "recommended_action": "apply_low_temp_preheat"
+  },
+  {
+    "battery_id": "BAT-RHEA-004",
+    "thermal_stability_score": 0.51,
+    "estimated_crystalline_drift": 0.296,
+    "estimated_brittleness": 0.6591,
+    "status": "FIELD_RISK",
+    "recommended_action": "apply_low_temp_preheat"
+  },
+  {
+    "battery_id": "BAT-RHEA-004",
+    "thermal_stability_score": 0.5,
+    "estimated_crystalline_drift": 0.3004,
+    "estimated_brittleness": 0.6591,
+    "status": "FIELD_RISK",
+    "recommended_action": "apply_low_temp_preheat"
+  }
+]

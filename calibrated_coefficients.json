@@ -1,0 +1,7 @@
+{
+  "alpha_temperature_coefficient": 0.007458,
+  "beta_charge_rate_coefficient": 0.043979,
+  "cycle_aging_factor": 0.0012,
+  "drift_offset": 0.22,
+  "calibration_rmse": 0.008369
+}

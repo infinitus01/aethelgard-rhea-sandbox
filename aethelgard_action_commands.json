@@ -1,0 +1,202 @@
+[
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-001",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-001",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-001",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-001",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-001",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-002",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-002",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-002",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-002",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-002",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-COOLING-BAT-LUNAR-003",
+    "operation": "DEGRADED_CHARGE_ACTIVE_COOLING",
+    "parameters": {
+      "max_charge_rate": 0.5,
+      "cooling_fan_duty": 1.0,
+      "target_temp_c": 22.0,
+      "terminal_lock_state": "UNLOCKED"
+    }
+  },
+  {
+    "command_id": "CMD-RECALL-BAT-LUNAR-003",
+    "operation": "PHYSICAL_RECALL",
+    "parameters": {
+      "max_charge_rate": 0.0,
+      "terminal_lock_state": "LOCKED_AT_STATION",
+      "fault_code": "ERR-LATTICE-COLLAPSE-0x3",
+      "notify_maintenance": true
+    }
+  },
+  {
+    "command_id": "CMD-RECALL-BAT-LUNAR-003",
+    "operation": "PHYSICAL_RECALL",
+    "parameters": {
+      "max_charge_rate": 0.0,
+      "terminal_lock_state": "LOCKED_AT_STATION",
+      "fault_code": "ERR-LATTICE-COLLAPSE-0x3",
+      "notify_maintenance": true
+    }
+  },
+  {
+    "command_id": "CMD-RECALL-BAT-LUNAR-003",
+    "operation": "PHYSICAL_RECALL",
+    "parameters": {
+      "max_charge_rate": 0.0,
+      "terminal_lock_state": "LOCKED_AT_STATION",
+      "fault_code": "ERR-LATTICE-COLLAPSE-0x3",
+      "notify_maintenance": true
+    }
+  },
+  {
+    "command_id": "CMD-RECALL-BAT-LUNAR-003",
+    "operation": "PHYSICAL_RECALL",
+    "parameters": {
+      "max_charge_rate": 0.0,
+      "terminal_lock_state": "LOCKED_AT_STATION",
+      "fault_code": "ERR-LATTICE-COLLAPSE-0x3",
+      "notify_maintenance": true
+    }
+  },
+  {
+    "command_id": "CMD-WARMING-BAT-RHEA-004",
+    "operation": "GEN_OPER_LOW_TEMP",
+    "parameters": {
+      "max_charge_rate": 0.3,
+      "preheat_elements_active": true,
+      "vibration_damping_active": true,
+      "warning_code": "WRN-BRITTLE-RHEA-LOWTEMP"
+    }
+  },
+  {
+    "command_id": "CMD-WARMING-BAT-RHEA-004",
+    "operation": "GEN_OPER_LOW_TEMP",
+    "parameters": {
+      "max_charge_rate": 0.3,
+      "preheat_elements_active": true,
+      "vibration_damping_active": true,
+      "warning_code": "WRN-BRITTLE-RHEA-LOWTEMP"
+    }
+  },
+  {
+    "command_id": "CMD-WARMING-BAT-RHEA-004",
+    "operation": "GEN_OPER_LOW_TEMP",
+    "parameters": {
+      "max_charge_rate": 0.3,
+      "preheat_elements_active": true,
+      "vibration_damping_active": true,
+      "warning_code": "WRN-BRITTLE-RHEA-LOWTEMP"
+    }
+  },
+  {
+    "command_id": "CMD-WARMING-BAT-RHEA-004",
+    "operation": "GEN_OPER_LOW_TEMP",
+    "parameters": {
+      "max_charge_rate": 0.3,
+      "preheat_elements_active": true,
+      "vibration_damping_active": true,
+      "warning_code": "WRN-BRITTLE-RHEA-LOWTEMP"
+    }
+  },
+  {
+    "command_id": "CMD-WARMING-BAT-RHEA-004",
+    "operation": "GEN_OPER_LOW_TEMP",
+    "parameters": {
+      "max_charge_rate": 0.3,
+      "preheat_elements_active": true,
+      "vibration_damping_active": true,
+      "warning_code": "WRN-BRITTLE-RHEA-LOWTEMP"
+    }
+  }
+]

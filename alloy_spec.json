@@ -1,0 +1,14 @@
+{
+  "alloy_generation": "GEN-2-REFRACTORY",
+  "composition": {
+    "base": ["Fe", "Co", "Ni"],
+    "refractory_additives": {
+      "W": 0.05,
+      "Mo": 0.03
+    }
+  },
+  "refractory_stabilization_index": 0.85,
+  "thermal_stability_model_version": "v2.1",
+  "brittleness_baseline": 0.15,
+  "brittleness_threshold": 0.42
+}
